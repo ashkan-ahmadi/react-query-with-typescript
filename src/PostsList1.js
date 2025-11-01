@@ -1,0 +1,21 @@
+import { useQuery } from '@tanstack/react-query'
+import { getPosts } from './api/POSTS'
+
+export default function PostsList1() {
+  const postsQuery = useQuery({
+    queryKey: ['posts'], // this must be unique
+    queryFn: getPosts,
+  })
+
+  if (postsQuery.isLoading) return <h1>Loading...</h1>
+  if (postsQuery.isError) return <pre>{JSON.stringify(postsQuery.error, null, 2)}</pre>
+
+  return (
+    <>
+      <h1>Posts List 1</h1>
+      {postsQuery.data?.map(post => (
+        <div key={post.id}>{post.title}</div>
+      ))}
+    </>
+  )
+}
