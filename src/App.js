@@ -1,6 +1,3 @@
-import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-
-import { POSTS } from './api/POSTS'
 import { useState } from 'react'
 import PostsList1 from './PostsList1'
 import PostsList2 from './PostsList2'
