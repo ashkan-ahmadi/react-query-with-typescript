@@ -6,6 +6,7 @@ export default function PostsList1() {
     queryKey: ['posts'], // this must be unique
     queryFn: getPosts,
     staleTime: 5000,
+    refetchInterval: 1000, // this will take precedence over staleTime
   })
 
   if (postsQuery.isLoading) return <h1>Loading...</h1>
