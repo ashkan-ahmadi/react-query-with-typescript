@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 
-import { POSTS } from './data/POSTS'
+import { POSTS } from './api/POSTS'
 
 /*  
 queryKeys:
