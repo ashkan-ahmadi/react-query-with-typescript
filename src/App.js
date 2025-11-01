@@ -31,7 +31,7 @@ function App() {
           setCurrentPage(<PostsList2 />)
         }}
       >
-        List 1
+        List 2
       </button>
 
       <section>{currentPage}</section>

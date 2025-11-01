@@ -13,6 +13,9 @@ export default function PostsList2() {
   return (
     <>
       <h1>Posts List 2</h1>
+
+      <p>Fetch Status: {postsQuery.fetchStatus}</p>
+      <p>Status: {postsQuery.status}</p>
       {postsQuery.data?.map(post => (
         <div key={post.id}>{post.title}</div>
       ))}

@@ -10,6 +10,7 @@ export const POSTS = [
   { id: 4, title: 'Post 4' },
 ]
 
-export const getPosts = () => {
+export const getPosts = async () => {
+  await new Promise(r => setTimeout(r, 500))
   return [...POSTS]
 }
