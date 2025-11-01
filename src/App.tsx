@@ -21,8 +21,6 @@ function App() {
     },
   })
 
-  postsQuery.status<<<
-
   const queryClient = useQueryClient()
 
   const newPostMutation = useMutation<void, unknown, string>({
